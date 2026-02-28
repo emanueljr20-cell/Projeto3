@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agência Criativa Web | Design Digital</title>
+  <meta name="description" content="Agência Criativa Web — Design, desenvolvimento e branding para negócios digitais modernos." />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <!-- Skip link (acessibilidade) -->
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container topo__grid">
+      <a class="logo" href="#home" aria-label="Agência Criativa Web - início">
+        <span class="logo__mark" aria-hidden="true">ACW</span>
+        <span class="logo__text">
+          <strong>Agência</strong> Criativa Web
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul id="menu" class="nav__lista">
+          <li><a href="#home" class="nav__link">Home</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre Nós</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+          <li><a href="#contato" class="nav__link nav__cta">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HOME -->
+    <section id="home" class="hero" aria-label="Boas-vindas">
+      <div class="container hero__wrap">
+        <div class="hero__content">
+          <p class="tag">Design digital • Branding • Web</p>
+          <h1>Seu próximo projeto com <span class="gradiente">impacto visual</span> e performance.</h1>
+          <p class="hero__sub">
+            Na <strong>Agência Criativa Web</strong>, unimos estratégia, design e tecnologia para criar experiências digitais
+            modernas, responsivas e focadas em conversão.
+          </p>
+
+          <div class="hero__acoes">
+            <a class="btn btn--primario" href="#contato">Solicitar orçamento</a>
+            <a class="btn btn--secundario" href="#servicos">Ver serviços</a>
+          </div>
+
+          <dl class="hero__metricas" aria-label="Números da agência">
+            <div class="metrica">
+              <dt>+120</dt>
+              <dd>projetos entregues</dd>
+            </div>
+            <div class="metrica">
+              <dt>98%</dt>
+              <dd>satisfação</dd>
+            </div>
+            <div class="metrica">
+              <dt>8 anos</dt>
+              <dd>de experiência</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__media" aria-hidden="false">
+          <figure class="hero__figure">
+            <!-- Imagem responsiva com srcset -->
+            <img
+              src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=70"
+              srcset="
+                https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=480&q=70 480w,
+                https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=70 900w,
+                https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1400&q=70 1400w
+              "
+              sizes="(max-width: 900px) 90vw, 40vw"
+              alt="Equipe criando um layout em um ambiente de trabalho moderno"
+              loading="lazy"
+            />
+            <figcaption class="sr-only">Ambiente criativo de design digital</figcaption>
+          </figure>
+
+          <div class="hero__card">
+            <p class="hero__card-title">Diferencial</p>
+            <p class="hero__card-text">Layouts responsivos, UI moderna, SEO técnico e performance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao">
+      <div class="container sobre">
+        <header class="secao__header">
+          <h2>Sobre Nós</h2>
+          <p>Somos uma agência focada em soluções digitais com estética premium e resultados mensuráveis.</p>
+        </header>
+
+        <div class="sobre__conteudo">
+          <div class="sobre__texto">
+            <p>
+              A <strong>Agência Criativa Web</strong> nasceu para ajudar marcas a se destacarem no digital com
+              <em>design inteligente</em>, identidade visual consistente e desenvolvimento moderno.
+            </p>
+            <ul class="lista-check">
+              <li><strong>Transparência</strong> do briefing à entrega</li>
+              <li><strong>Agilidade</strong> com processos bem definidos</li>
+              <li><strong>Qualidade</strong> em cada detalhe visual</li>
+              <li><strong>Performance</strong> e acessibilidade como padrão</li>
+            </ul>
+          </div>
+
+          <div class="sobre__cards">
+            <article class="card">
+              <h3>Missão</h3>
+              <p>Criar experiências digitais úteis, bonitas e rápidas.</p>
+            </article>
+            <article class="card">
+              <h3>Visão</h3>
+              <p>Ser referência em design responsivo e conversão.</p>
+            </article>
+            <article class="card">
+              <h3>Valores</h3>
+              <p>Colaboração, consistência e foco no usuário.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS (GRID) -->
+    <section id="servicos" class="secao secao--alt">
+      <div class="container">
+        <header class="secao__header">
+          <h2>Serviços</h2>
+          <p>Um pacote completo para sua presença digital: do visual ao código.</p>
+        </header>
+
+        <div class="servicos-grid" role="list">
+          <article class="servico" role="listitem">
+            <h3>Design Gráfico</h3>
+            <p>Peças para redes sociais, apresentações, materiais institucionais e campanhas.</p>
+            <span class="pill">Identidade</span>
+          </article>
+
+          <article class="servico" role="listitem">
+            <h3>Desenvolvimento Web</h3>
+            <p>Sites responsivos, landing pages e interfaces modernas com foco em performance.</p>
+            <span class="pill">Responsivo</span>
+          </article>
+
+          <article class="servico" role="listitem">
+            <h3>Branding</h3>
+            <p>Criação de marca, posicionamento, guidelines e aplicações consistentes.</p>
+            <span class="pill">Estratégia</span>
+          </article>
+
+          <article class="servico" role="listitem">
+            <h3>UI/UX</h3>
+            <p>Arquitetura de informação, prototipação e testes para experiência impecável.</p>
+            <span class="pill">Experiência</span>
+          </article>
+
+          <article class="servico" role="listitem">
+            <h3>Conteúdo & SEO</h3>
+            <p>Otimização on-page, estrutura semântica e conteúdo para busca e conversão.</p>
+            <span class="pill">Crescimento</span>
+          </article>
+
+          <article class="servico" role="listitem">
+            <h3>Manutenção</h3>
+            <p>Atualizações, melhorias contínuas, monitoramento e suporte sob demanda.</p>
+            <span class="pill">Suporte</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="secao">
+      <div class="container">
+        <header class="secao__header">
+          <h2>Depoimentos</h2>
+          <p>O que clientes dizem sobre nosso trabalho (fictícios).</p>
+        </header>
+
+        <div class="depoimentos">
+          <article class="depoimento">
+            <p class="depoimento__texto">
+              “O site ficou lindo e rápido. Nossa taxa de conversão aumentou logo na primeira semana.”
+            </p>
+            <div class="depoimento__autor">
+              <span class="avatar" aria-hidden="true">ML</span>
+              <div>
+                <strong>Marina Lopes</strong>
+                <small>Loja Aurora</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="depoimento">
+            <p class="depoimento__texto">
+              “A identidade visual trouxe consistência para a marca. Atendimento organizado e entrega pontual.”
+            </p>
+            <div class="depoimento__autor">
+              <span class="avatar" aria-hidden="true">RS</span>
+              <div>
+                <strong>Rafael Souza</strong>
+                <small>Studio Move</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="depoimento">
+            <p class="depoimento__texto">
+              “A landing page ficou perfeita no mobile. O layout se adapta e mantém a qualidade em qualquer tela.”
+            </p>
+            <div class="depoimento__autor">
+              <span class="avatar" aria-hidden="true">PC</span>
+              <div>
+                <strong>Paula Castro</strong>
+                <small>Mentoria Fluxo</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao secao--alt">
+      <div class="container contato">
+        <header class="secao__header">
+          <h2>Contato</h2>
+          <p>Vamos tirar sua ideia do papel? Fale com a gente.</p>
+        </header>
+
+        <div class="contato__grid">
+          <div class="contato__info">
+            <h3>Informações</h3>
+            <ul class="contato__lista">
+              <li><strong>Endereço:</strong> Av. Criativa, 123 — Belo Horizonte/MG</li>
+              <li><strong>Telefone:</strong> (31) 99999-9999</li>
+              <li><strong>E-mail:</strong> contato@agenciacriativaweb.com</li>
+              <li><strong>Horário:</strong> Seg–Sex • 09:00–18:00</li>
+            </ul>
+
+            <div class="contato__banner">
+              <p><strong>Resposta rápida:</strong> geralmente em até 1 dia útil.</p>
+            </div>
+          </div>
+
+          <form class="form" action="#" method="post" aria-label="Formulário de contato">
+            <label>
+              <span>Nome</span>
+              <input type="text" name="nome" placeholder="Seu nome" required />
+            </label>
+
+            <label>
+              <span>E-mail</span>
+              <input type="email" name="email" placeholder="seuemail@exemplo.com" required />
+            </label>
+
+            <label>
+              <span>Mensagem</span>
+              <textarea name="mensagem" rows="5" placeholder="Conte sobre seu projeto..." required></textarea>
+            </label>
+
+            <button class="btn btn--primario" type="submit">Enviar mensagem</button>
+            <p class="form__nota">Ao enviar, você concorda em ser contatado para retorno do orçamento.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__wrap">
+      <p>© <span id="ano"></span> Agência Criativa Web. Todos os direitos reservados.</p>
+      <a href="#home" class="rodape__link">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    // Menu responsivo (hambúrguer) + acessibilidade
+    const toggle = document.querySelector(".menu-toggle");
+    const menu = document.getElementById("menu");
+
+    toggle.addEventListener("click", () => {
+      const isOpen = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!isOpen));
+      menu.classList.toggle("nav__lista--aberta");
+    });
+
+    // Fechar menu ao clicar em link (mobile)
+    menu.addEventListener("click", (e) => {
+      const a = e.target.closest("a");
+      if (!a) return;
+      toggle.setAttribute("aria-expanded", "false");
+      menu.classList.remove("nav__lista--aberta");
+    });
+
+    // Ano no rodapé
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
